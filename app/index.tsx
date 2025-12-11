@@ -6,7 +6,7 @@ export default function App() {
   const [gato, setGato] = useState();
   const getGato = async () => {
     const response = await axios.get(
-      "https://api.thecatapi.com/v1/images/search"
+      "https://api.adviceslip.com/advice"
     );
     setGato(response.data[0].url);
   };
